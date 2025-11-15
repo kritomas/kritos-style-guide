@@ -8,13 +8,13 @@ These rules apply everywhere, to every language.
 
 ## Indentation
 
-Always indent with **tabs**, **never spaces**.
+Always indent with **tabs**, **never spaces**, regardless of which your language of choice considers to be "correct".
 
-Align stuff by first indenting (with tabs) to the level of the thing you are aligning to, and then by adding spaces.
+Align stuff by first indenting (with tabs) to the level of the thing you are aligning to, and then complete by adding spaces.
 
-Basically, **Indent with tabs, align with spaces.**
+Basically, **Indent with tabs, align with spaces. Your language doesn't get a say in this matter.**
 
-## Naming convention
+## Naming Convention
 
 Types (eg. classes, C typedefs) should be named `Capitalised_Snake_Case`.
 
@@ -24,13 +24,27 @@ Everything else should be named `lower_snake_case`.
 
 Refrain from using shortcuts (eg. `lsc` instead of `lower_snake_case`).
 
+## Variable Declaration
+
+Don't declare multiple variables on the same line. This is especially important for pointer and reference types in C/C++.
+
+## Comments
+
+Don't comment on what the code does. That alone should already be obvious enough from the code itself. If it isn't, you're doing it wrong. Instead, comment on facts that aren't immediately obvious (eg. why this solution was chosen, when this other solution seems better).
+
+Only exception is API documentation at the head of functions, classes, etc. In that case, there should be a short summary of what the **entire** thing does, what it is for, and how to use it, in a single comment (basically, Doxygen).
+
+## Team
+
+**If your team uses different rules in your shared codebase, don't override them with these rules.** (Well, not intentionally, at least.)
+
 # C-Style
 
 These rules only apply to C-Style languages.
 
 ## Blocks
 
-**Use the Allman style**:
+**Use the Allman style.**
 
 Block-confining curly braces should always be by themselves on a line, on the same level as the block they're in:
 
@@ -53,19 +67,36 @@ else
 }
 ```
 
-Furthermore, Languages usually allow blocks without curly-braces, so long as they only contain a single line. Do not do that:
+Furthermore, languages usually allow blocks without curly-braces, so long as they only contain a single line. Don't do that:
 
 ```c
-if (something) do_things(); // NO
+if (something) do_one_thing(); // NO
 
 if (something)
-	do_things(); // NO
+	do_one_thing(); // NO
 
 if (something)
 {
-	do_things(); // Correct
+	do_one_thing(); // Correct
 }
 ```
+
+# C/C++
+
+These rules only apply to C and C++.
+
+## Pointers and References
+
+Pointers and references should be declared with the asterisk next to the type, not the name:
+
+```c
+int* pointer;
+int& reference; // C++ only
+```
+
+## Enums
+
+Values in an enum should be named with a common prefix (ideally the enum's name).
 
 # SQL
 
