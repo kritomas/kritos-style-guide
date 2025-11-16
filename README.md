@@ -1,6 +1,6 @@
-# Kritos Coding Style
+# Kritos Style Guide
 
-This is a description of the style I (should) write my code with. Mostly to help me stop changing it every project.
+This is a guide to the style I (should) write my code with. Mostly to help me stop changing it every project.
 
 # General
 
