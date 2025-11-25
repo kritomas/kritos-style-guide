@@ -98,6 +98,16 @@ int& reference; // C++ only
 
 Values in an enum should be named with a common prefix (ideally the enum's name).
 
+# Python
+
+These rules only apply to Python.
+
+## Indentation (again)
+
+I can't stress this enough, **indent with TABS!**
+
+This is especially important in languages with significant whitespace, where copy-pasted code indented with spaces could cause strange bugs caused by code being indented to the wrong level. Simply using tabs for indentation mitigates this, while still allowing everyone to configure indentation width according to taste.
+
 # SQL
 
 These rules only apply to SQL.
