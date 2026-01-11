@@ -22,7 +22,7 @@ Constants should be named `UPPER_SNAKE_CASE`.
 
 Everything else should be named `lower_snake_case`.
 
-Refrain from using shortcuts (eg. `lsc` instead of `lower_snake_case`).
+Refrain from using shortcuts (e.g. `lsc` instead of `lower_snake_case`), unless the meaning is very obvious (e.g. `i` for `index`).
 
 ## Variable Declaration
 
@@ -34,13 +34,23 @@ Don't comment on what the code does. That alone should already be obvious enough
 
 Only exception is API documentation at the head of functions, classes, etc. In that case, there should be a short summary of what the **entire** thing does, what it is for, and how to use it, in a single comment (basically, Doxygen).
 
+## File Formatting of Plaintext Files
+
+Save your files with UTF-8 formatting.
+
+End your lines with LF (POSIX-style).
+
+End your files with a trailing newline.
+
+Refrain from using non-ASCII characters (though the use of UTF-8 should make them okay, especially in comments).
+
 ## Team
 
 **If your team uses different rules in your shared codebase, don't override them with these rules.** (Well, not intentionally, at least.)
 
 # C-Style
 
-These rules only apply to C-Style languages.
+These rules apply to C-Style languages.
 
 ## Blocks
 
@@ -89,7 +99,7 @@ These rules only apply to C and C++.
 
 Pointers and references should be declared with the asterisk next to the type, not the name:
 
-```c
+```cpp
 int* pointer;
 int& reference; // C++ only
 ```
@@ -98,9 +108,9 @@ int& reference; // C++ only
 
 Values in an enum should be named with a common prefix (ideally the enum's name).
 
-# Python
+# Significant Whitespace
 
-These rules only apply to Python.
+These rules apply to languages with significant whitespace (e.g. Python).
 
 ## Indentation (again)
 
