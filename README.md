@@ -16,11 +16,11 @@ Basically, **Indent with tabs, align with spaces. Your language doesn't get a sa
 
 ## Naming Convention
 
-Types (eg. classes, C typedefs) should be named `Capitalised_Snake_Case`.
+Types (eg. classes, C typedefs) should be named in `Capitalised_Snake_Case`.
 
-Constants should be named `UPPER_SNAKE_CASE`.
+Constants should be named in `UPPER_SNAKE_CASE`.
 
-Everything else should be named `lower_snake_case`.
+Everything else should be named in `lower_snake_case`.
 
 Refrain from using shortcuts (e.g. `lsc` instead of `lower_snake_case`), unless the meaning is very obvious (e.g. `i` for `index`).
 
@@ -122,4 +122,17 @@ This is especially important in languages with significant whitespace, where cop
 
 These rules only apply to SQL.
 
-TODO
+## Naming Convention
+
+SQL keywords should be spelled in `UPPERCASE`.
+
+Database objects (So everything created by `CREATE`) should be named in `Captialised_Snake_Case`. Additionally:
+
+-	Tables should be named in plural.
+-	Databases should be named in singular.
+-	Extensions, roles, schemas, types and users can be named as per the needs of the project.
+-	Everything else should be named in singular, with an affix denoting the object type (e.g. `*_Index` for indices).
+
+Non-database objects (e.g. table columns, type attributes...) should be named in `lower_snake_case`.
+
+Refrain from using `"quoted identifiers"` and from using SQL keywords as anything other than SQL keywords.
