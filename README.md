@@ -20,7 +20,7 @@ Types (eg. classes, C typedefs) should be named in `Capitalised_Snake_Case`.
 
 Constants should be named in `UPPER_SNAKE_CASE`.
 
-Everything else should be named in `lower_snake_case`.
+Everything else, including functions and variables, should be named in `lower_snake_case`.
 
 Refrain from using shortcuts (e.g. `lsc` instead of `lower_snake_case`), unless the meaning is very obvious (e.g. `i` for `index`).
 
@@ -129,10 +129,12 @@ SQL keywords should be spelled in `UPPERCASE`.
 Database objects (So everything created by `CREATE`) should be named in `Captialised_Snake_Case`. Additionally:
 
 -	Tables should be named in plural.
--	Databases should be named in singular.
--	Extensions, roles, schemas, types and users can be named as per the needs of the project.
+-	Databases, domains, extensions, functions, roles, schemas, types and users can be named as per the needs of the project.
 -	Everything else should be named in singular, with an affix denoting the object type (e.g. `*_Index` for indices).
 
-Non-database objects (e.g. table columns, type attributes...) should be named in `lower_snake_case`.
+Non-database objects (e.g. table columns, type attributes...) should be named in `lower_snake_case`. Additionally:
+
+-	Functions can also be named in `lower_snake_case`, despite being a database object. This is to be more in-line with the naming convention for other languages.
+-	Databases can also be named in `lower_snake_case`, despite being a database object. This is due to name case-sensitivity being wonky and requiring `"quoted identifiers"` at times.
 
 Refrain from using `"quoted identifiers"` and from using SQL keywords as anything other than SQL keywords.
